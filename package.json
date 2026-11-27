@@ -1,0 +1,24 @@
+{
+  "name": "test_automation_playground_testframework",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Anikenjale/Test_Automation_Playground_TestFramework.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Anikenjale/Test_Automation_Playground_TestFramework/issues"
+  },
+  "homepage": "https://github.com/Anikenjale/Test_Automation_Playground_TestFramework#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.65.1"
+  }
+}
